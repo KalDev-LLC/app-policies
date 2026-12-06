@@ -1,6 +1,6 @@
-# kaldev-llc.github.io
+# app-policies
 
-Public pages for KalDev LLC apps: an about page, privacy policy and support page for each app. Served by GitHub Pages at https://kaldev-llc.github.io.
+Public pages for KalDev LLC apps: an about page, privacy policy and support page for each app. Served by GitHub Pages at https://apps.dakotakallas.dev.
 
 The app code lives in private repos. This repo holds only these pages.
 
@@ -14,9 +14,14 @@ assets/site.css             Shared styles (light and dark)
 <app-slug>/support/         Support page    → Apple's Support URL
 <app-slug>/icon.png         256 px app icon
 404.html                    Not-found page
+CNAME                       Custom domain for GitHub Pages (keep this file)
 ```
 
 Each page is plain HTML: no build step and no Jekyll (`.nojekyll`).
+
+## Domain
+
+The site lives on `apps.dakotakallas.dev`, not a `github.io` address, so the repo can be renamed or moved without breaking the links in the app stores. DNS has one record: a `CNAME` from `apps` to `kaldev-llc.github.io`. Links in the pages start with `/`, so they only work at the domain's root.
 
 ## Adding another app
 
