@@ -25,7 +25,7 @@ The site lives on `apps.dakotakallas.dev`, not a `github.io` address, so the rep
 
 ## Adding another app
 
-1. Copy `sheepshead-scorekeeper/` to a new folder named after the app's slug, for example `flip-tally/`.
+1. Copy `sheepshead/` to a new folder named after the app, for example `flip-tally/`.
 2. Replace `icon.png` with a 256 px export of that app's icon.
 3. In each of the three pages, change the app name, the links in the header, and the `--accent` colours in the `<style>` block.
 4. Rewrite the privacy policy to match what that app actually does. It must cover any data the app collects or sends (accounts, analytics, crash reports, ads, network services), any third parties that receive it, and how users can delete it. Set the effective date.
