@@ -12,6 +12,7 @@ assets/site.css             Shared styles (light and dark)
 <app-slug>/index.html       About the app
 <app-slug>/privacy/         Privacy policy  → URL for App Store Connect and Google Play
 <app-slug>/support/         Support page    → Apple's Support URL
+<app-slug>/terms/           Terms of service (optional) → EULA link for the stores
 <app-slug>/icon.png         256 px app icon
 404.html                    Not-found page
 CNAME                       Custom domain for GitHub Pages (keep this file)
